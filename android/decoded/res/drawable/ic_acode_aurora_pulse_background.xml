@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="108.0dp" android:width="108.0dp" android:viewportWidth="108.0" android:viewportHeight="108.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <group android:scaleX="0.6666667" android:scaleY="0.6666667" android:translateX="18.0" android:translateY="18.0">
+        <path android:fillColor="@drawable/ic_acode_aurora_pulse_background__0" android:pathData="M -27 -27 H 135 V 135 H -27 Z" />
+        <path android:fillColor="@drawable/ic_acode_aurora_pulse_background__1" android:pathData="M -9 78 C 12 51 30 62 46 41 62 20 78 19 119 36 v 26 C 87 43 69 47 54 65 37 85 15 94 -9 94 Z" />
+        <path android:fillColor="@drawable/ic_acode_aurora_pulse_background__2" android:pathData="M -7 43 C 18 61 33 82 56 78 c 24 -4 29 -35 59 -47 v 28 C 91 69 85 98 56 101 30 104 14 81 -7 69 Z" />
+        <path android:fillColor="#ffffff" android:pathData="M 17.8 20 A 1.2 1.2 0 1 0 20.2 20 A 1.2 1.2 0 1 0 17.8 20 Z" android:fillAlpha="0.72" />
+        <path android:fillColor="#ffffff" android:pathData="M 87.2 19 A 0.8 0.8 0 1 0 88.8 19 A 0.8 0.8 0 1 0 87.2 19 Z" android:fillAlpha="0.62" />
+        <path android:fillColor="#ffffff" android:pathData="M 93.9 83 A 1.1 1.1 0 1 0 96.1 83 A 1.1 1.1 0 1 0 93.9 83 Z" android:fillAlpha="0.75" />
+        <path android:fillColor="#ffffff" android:pathData="M 12.3 92 A 0.7 0.7 0 1 0 13.7 92 A 0.7 0.7 0 1 0 12.3 92 Z" android:fillAlpha="0.65" />
+    </group>
+</vector>

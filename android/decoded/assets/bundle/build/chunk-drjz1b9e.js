@@ -1,0 +1,2 @@
+import{uf,G}from"./chunk-3wqx6htv.js";import{t,m,y,W}from"./chunk-m91bhtxh.js";import{n}from"./chunk-3pxe6rvg.js";function cn(i,a,r,h){return uf(()=>y(i,!1,a,r,h,1))}function $c(i,a,r,h,o,g,f){let e=cn(i,a,r,4e3);if(e.height===0)return{width:o,height:g,content:f};let c=e.height+12,s=Math.max(o,Math.ceil(e.width+2*h));return{width:s,height:Math.ceil(g+c),content:m(e,s/2,h+e.height/2,' class="pele-title" font-weight="var(--_tw)"')+`<g transform="translate(${t((s-o)/2)},${t(c)})">${f}</g>`}}var Fn=n(()=>{W();G()});
+export{cn,$c,Fn};

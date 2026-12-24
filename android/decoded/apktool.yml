@@ -1,0 +1,19 @@
+version: 3.0.3-dirty
+apkFileName: RAcode.apk
+usesFramework:
+  ids:
+  - 1
+sdkInfo:
+  minSdkVersion: 26
+  targetSdkVersion: 37
+versionInfo:
+  versionCode: 10002
+  versionName: 1.0.2
+resourcesInfo:
+  packageId: 127
+doNotCompress:
+- arsc
+- png
+- webp
+- assets/dexopt/baseline.prof
+- assets/dexopt/baseline.profm

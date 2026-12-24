@@ -1,0 +1,3 @@
+import{y,W}from"./chunk-m91bhtxh.js";import{n}from"./chunk-3pxe6rvg.js";function pi(r,f,i,t,a=0){let e=r;return e!==void 0&&(e.includes("<")&&(e=e.replace(s,"&lt;")),e.includes(":fa-")&&(e=e.replace(u,"&colon;fa-"))),y(e,!1,f,i,t,a)}function Er(r,f,i,t,a=0){let e=pi(r,f,i,t,a);if(r===void 0||e.width<=t)return e;let d="",o=0;for(let l of r.match(b)??[]){if(l.trim()===""||l.length>2&&l[0]==="<")o=0;else{let c=f.width(l.length>2?"x":l,i,a);o>0&&o+c>t&&(d+=`
+`,o=0),o+=c}d+=l}return pi(d,f,i,t,a)}var s,u,b;var gl=n(()=>{W();s=/<(?!br\s*\/?>)/gi,u=/:fa-/g,b=/<br\s*\/?>|ﬂ°°?\w+¶ß|&#?\w+;|[\ud800-\udbff][\udc00-\udfff]|[\s\S]/gi});
+export{pi,Er,gl};

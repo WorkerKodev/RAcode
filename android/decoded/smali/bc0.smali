@@ -1,0 +1,11 @@
+.class public final Lbc0;
+.super Ljava/lang/Object;
+.source "r8-map-id-1e0cce6349e03725a320929b603934e5f98590b92bd639c1460fb7e8ce145711"
+
+
+# instance fields
+.field public a:I
+
+.field public b:Ljava/lang/String;
+
+.field public c:Lcom/racode/app/runtime/Callback;

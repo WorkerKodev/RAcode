@@ -1,0 +1,2 @@
+import{Yt,Jt}from"./chunk-3pk1xg88.js";import{n}from"./chunk-3pxe6rvg.js";function f(){let e=!1;return(t,c)=>{r.lastIndex=c;let a=r.exec(t);if(a===null)return-1;let i=r.lastIndex;if(a[1]===void 0)return i;if(e)return-1;let u=t.indexOf("}",i);return e=u===-1,u+1||-1}}function Ea(e="ACC_DESCR"){return{...Yt,name:e,scanner:f}}var r;var pl=n(()=>{Jt();r=/[\t ]*accDescr(?:[\t ]*:(?:[^\n\r]*?(?=%%)|[^\n\r]*)|\s*({))/y});
+export{Ea,pl};

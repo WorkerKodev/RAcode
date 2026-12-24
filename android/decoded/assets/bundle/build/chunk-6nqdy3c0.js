@@ -1,0 +1,1 @@
+import{n}from"./chunk-3pxe6rvg.js";var i,p;var d=n(()=>{i={"+":"inserted","-":"deleted","@":"meta"},p={name:"diff",token:function(e){var o=e.string.search(/[\t ]+?$/);if(!e.sol()||o===0)return e.skipToEnd(),("error "+(i[e.string.charAt(0)]||"")).replace(/ $/,"");var r=i[e.peek()]||e.skipToEnd();if(o===-1)e.skipToEnd();else e.pos=o;return r}}});d();export{p as diff};

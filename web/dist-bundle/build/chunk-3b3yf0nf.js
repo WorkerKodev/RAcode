@@ -1,0 +1,4 @@
+import{Oi,un,We,po,l,X,Jn,Gi}from"./chunk-qbwc9prr.js";un();Gi();X();po();function d(){Jn(f,g,strings["syntax highlighting"])}function f(){let t=[...Oi()].sort((e,n)=>e.caption.localeCompare(n.caption)),i=editorManager.activeFile?.currentMode||"",o=t.findIndex(({mode:e})=>e===i);if(o>0){let[e]=t.splice(o,1);t.unshift(e)}return t.map(({aliases:e=[],caption:n,extensions:s,mode:r})=>{let a=[n,r,s,...e].filter(Boolean).join(" "),c=n.toLowerCase()===r?n:`${n} (${r})`;return{active:r===i,value:r,text:`<div style="display: flex; flex-direction: column;">
+      <strong style="font-size: 1rem;">${c}</strong>
+      <span hidden>${a}</span>
+    </div>`}})}function g(t){let i=editorManager.activeFile,o;try{o=l.parseJSON(localStorage.modeassoc)||{}}catch(e){o={}}o[We.extname(i.filename)]=t,localStorage.modeassoc=JSON.stringify(o),i.setMode(t)}export{d as default};

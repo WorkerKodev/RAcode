@@ -1,0 +1,2 @@
+import{n}from"./chunk-3pxe6rvg.js";function o(u){let t=String(u||"").trim().replace(/^v/i,"").split(".");if(t.length!==3)return null;let e=t.map((r)=>{if(!/^\d+$/.test(r))return Number.NaN;return Number(r)});if(e.some((r)=>!Number.isSafeInteger(r)))return null;return e}function s(u,t){let e=o(u),r=o(t);if(!e||!r)return 0;for(let i=0;i<e.length;i++){if(e[i]>r[i])return 1;if(e[i]<r[i])return-1}return 0}function Qr(u,t){return s(u,t)>0}var Na=()=>{};
+export{Qr,Na};
